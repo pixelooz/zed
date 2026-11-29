@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "completions": {
+    "words_min_length": 2,
+  },
   "window_title_format": "${projectName}${separator}${fileName}",
   "format_on_save": "modifications_if_available",
   "markdown_preview": {
@@ -20,6 +23,7 @@
   "lsp_results_location": "picker",
   "proxy": "",
   "title_bar": {
+    "show": "never",
     "show_menus": true,
     "show_branch_status_icon": true,
   },
@@ -34,9 +38,6 @@
     "enabled": false,
   },
   "diff_view_style": "unified",
-  "edit_predictions": {
-    "provider": "zed",
-  },
   "auto_update": true,
   "relative_line_numbers": "enabled",
   "soft_wrap": "none",
@@ -53,16 +54,17 @@
   "colorize_brackets": true,
   "collaboration_panel": {
     "button": false,
-    "default_width": 320.0,
+    "default_width": 370.0,
   },
   "git_panel": {
-    "default_width": 320.0,
+    "default_width": 370.0,
   },
   "agent": {
+    "terminal_init_command": "",
     "threads_sidebar": {
       "position": "left",
       "auto_open": false,
-      "default_width": 320.0,
+      "default_width": 370.0,
     },
     "flexible": false,
     "dock": "right",
@@ -70,14 +72,14 @@
     "default_model": {
       "effort": "high",
       "provider": "google",
-      "model": "gemini-4-hydrogen",
+      "model": "gemini-3.5-flash-lite",
       "enable_thinking": true,
     },
     "default_width": 450.0,
   },
   "outline_panel": {
     "button": false,
-    "default_width": 320.0,
+    "default_width": 370.0,
   },
   "cursor_blink": false,
   "git": {
@@ -87,7 +89,7 @@
     },
   },
   "project_panel": {
-    "default_width": 320.0,
+    "default_width": 370.0,
     "diagnostic_badges": true,
   },
   "tabs": {
@@ -215,6 +217,11 @@
       },
       {
         "token_type": "typeAlias",
+        "token_modifiers": ["library"],
+        "foreground_color": "#FF5A58FF",
+      },
+      {
+        "token_type": "enum",
         "token_modifiers": ["library"],
         "foreground_color": "#FF5A58FF",
       },

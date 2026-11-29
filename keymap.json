@@ -16,14 +16,14 @@
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-/": "workspace::ToggleBottomDock",
+      "ctrl-?": "workspace::ToggleBottomDock",
       "ctrl-\\": "tab_switcher::Toggle",
     },
   },
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-?": "terminal_panel::Toggle",
+      "ctrl-/": "terminal_panel::Toggle",
       "ctrl-D": "debug_panel::Toggle",
     },
   },
@@ -107,6 +107,9 @@
     "context": "GitPanel && (ChangesList || HistoryList) && !GitBranchSelector && !GitRepositoryCollector",
     "bindings": {
       "space g e": "git_panel::Toggle",
+      "space e": "project_panel::Toggle",
+      "space a e": "agent::Toggle",
+      "space t e": "multi_workspace::ToggleWorkspaceSidebar",
     },
   },
   {
@@ -413,6 +416,18 @@
     "context": "AgentPanel",
     "unbind": {
       "alt-cmd-shift-n": "agent::ToggleNewThreadMenu",
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "cmd-t": "workspace::NewTerminal",
+    },
+  },
+  {
+    "context": "Terminal",
+    "unbind": {
+      "cmd-n": "workspace::NewTerminal",
     },
   },
 ]
