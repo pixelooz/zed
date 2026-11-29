@@ -11,7 +11,7 @@
     "words_min_length": 2,
   },
   "window_title_format": "${projectName}${separator}${fileName}",
-  "format_on_save": "modifications_if_available",
+  "format_on_save": "on",
   "markdown_preview": {
     "limit_content_width": true,
     "max_width": 1000.0,
