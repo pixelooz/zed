@@ -267,9 +267,12 @@
       },
       {
         "token_type": "macro",
-        // "foreground_color": "#A1A6FFff",
-        // "foreground_color": "#FF5A58FF",
-        "foreground_color": "#3CB0E6ff",
+        "token_modifiers": ["library"],
+        "foreground_color": "#4CB5E6ff",
+      },
+      {
+        "token_type": "macro",
+        "style": ["function.special"],
       },
       {
         "token_type": "selfTypeKeyword",
@@ -287,14 +290,24 @@
       },
     ],
   },
+
   // ===== Language Configurations ==========================================================
   "languages": {
     "Markdown": {
       "language_servers": ["marksman"],
+      "preferred_line_length": 170,
+      "soft_wrap": "bounded",
+      "prettier": {
+        "allowed": true,
+        "printWidth": 170,
+        "proseWrap": "always",
+      },
     },
   },
+
   // ===== Language Servers Allowed List ====================================================
   "language_servers": ["!codebook", "..."],
+
   // ===== Lsp Configuration ================================================================
   "lsp": {
     // === Rust Lsp =========================================================================
@@ -308,6 +321,7 @@
         },
       },
     },
+
     // === Java Lsp =========================================================================
     "jdtls": {
       "settings": {
